@@ -1,0 +1,38 @@
+[
+  {
+    "type": "ip",
+    "indicator": "185.220.101.1",
+    "frequency": 2,
+    "vt_malicious": 10,
+    "risk_score": 8.8,
+    "risk_level": "critical",
+    "source": "suricata+virustotal"
+  },
+  {
+    "type": "signature",
+    "indicator": "ET MALWARE Cobalt Strike Beacon",
+    "frequency": 1,
+    "max_cvss": 10.0,
+    "risk_score": 8.65,
+    "risk_level": "critical",
+    "source": "suricata+vulners"
+  },
+  {
+    "type": "signature",
+    "indicator": "ET SCAN Potential SSH Scan",
+    "frequency": 1,
+    "max_cvss": 6.5,
+    "risk_score": 5.05,
+    "risk_level": "medium",
+    "source": "suricata+vulners"
+  },
+  {
+    "type": "ip",
+    "indicator": "10.0.0.5",
+    "frequency": 3,
+    "vt_malicious": 0,
+    "risk_score": 0.45,
+    "risk_level": "low",
+    "source": "suricata+virustotal"
+  }
+]
